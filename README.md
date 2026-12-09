@@ -1,6 +1,6 @@
 # 动力电池回收匿名研究网页 V2
 
-[打开匿名研究网页](https://sss-sks.github.io/-/) · [直接下载集成式HTML](https://github.com/SSS-SKS/-/releases/download/offline-html/battery-recycling-research.html)
+[打开匿名研究网页](https://sss-sks.github.io/-/) · [直接下载集成式HTML](https://github.com/SSS-SKS/-/raw/refs/heads/main/index.html)
 
 网页按概览、正文、复算、证据四个入口组织。保留6章短读、4类可输入计算、18幅图表、84条来源及76条报告引用映射。详细推导与实施建议集中在可展开附录，来源每页20条，模型数据分6组并支持完整ZIP下载。
 
@@ -10,7 +10,7 @@
 
 | 要找什么 | 仓库位置 |
 | --- | --- |
-| 单文件网页和离线发布 | [index.html](index.html) · [离线版本](https://github.com/SSS-SKS/-/releases/tag/offline-html) |
+| 单文件网页和离线发布 | [index.html](index.html) · [历史离线版本](https://github.com/SSS-SKS/-/releases/tag/offline-html) |
 | 原始题录索引和来源工作簿 | [data/](data/) |
 | 图表、模型复算材料和公开来源 | [research/](research/) |
 | 复算程序与发布文件校验 | [check_core.py](check_core.py) · [check_public.py](check_public.py) · [file-manifest.sha256](file-manifest.sha256) |
@@ -37,6 +37,8 @@ Python 3.10或更新版本，无额外依赖：
 ```sh
 python check_public.py
 ```
+
+网页校验将内嵌来源、引文编号、图件及下载附件与归档逐项对照，并检查附录正文的字符编码。
 
 在支持 `sha256sum` 的环境中运行 `sha256sum -c file-manifest.sha256`，核对公开归档文件的实际字节。
 
