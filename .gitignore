@@ -7,3 +7,5 @@
 private/
 local-report/
 ~$*
+__pycache__/
+*.py[cod]

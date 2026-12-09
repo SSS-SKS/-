@@ -6,6 +6,15 @@
 
 点击“保存HTML”可离线使用；“复制HTML代码”可在浏览器允许时复制完整源代码，受限时自动保存文件。正文和附录分别提供打印入口。网页与正式报告独立保存，不提供Word下载。
 
+## 文件入口
+
+| 要找什么 | 仓库位置 |
+| --- | --- |
+| 单文件网页和离线发布 | [index.html](index.html) · [离线版本](https://github.com/SSS-SKS/-/releases/tag/offline-html) |
+| 原始题录索引和来源工作簿 | [data/](data/) |
+| 图表、模型复算材料和公开来源 | [research/](research/) |
+| 复算程序与发布文件校验 | [check_core.py](check_core.py) · [check_public.py](check_public.py) · [file-manifest.sha256](file-manifest.sha256) |
+
 ## 输入计算
 
 - 信息窗口：运输间隔、提前报送系数和观察阈值；显示均值、中位数、分位、零值概率及尾部概率。
@@ -28,6 +37,8 @@ Python 3.10或更新版本，无额外依赖：
 ```sh
 python check_public.py
 ```
+
+在支持 `sha256sum` 的环境中运行 `sha256sum -c file-manifest.sha256`，核对公开归档文件的实际字节。
 
 核心参考值为待匹配窗口10.31日、超过15日概率31.67%、周转上限4日及缩短准备后的4.5日、全链条回收64.60%、企业排放强度0.44吨CO₂/吨。全部为给定假设下的条件结果，不表示现实违规率、全国回收率或生命周期净减排。
 
