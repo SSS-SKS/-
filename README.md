@@ -2,7 +2,14 @@
 
 [打开匿名研究网页](https://sss-sks.github.io/-/) · [直接下载集成式HTML](https://github.com/SSS-SKS/-/raw/refs/heads/main/index.html)
 
-网页按概览、正文、复算、证据四个入口组织。保留6章短读、4类可输入计算、18幅图表、84条来源及76条报告引用映射。详细推导与实施建议集中在可展开附录，来源每页20条，模型数据分6组并支持完整ZIP下载。
+## 按研究问题进入
+
+| 想了解什么 | 从这里开始 |
+| --- | --- |
+| 动力电池从退役到再利用经历哪些环节？ | [研究网页](index.html)中的概览与六章短读 |
+| 运输、贮存、回收和碳排放如何估算？ | 网页的复算区可修改参数、恢复参考情景并下载结果 |
+| 某个结论对应哪张图、哪条来源？ | [18 幅图表目录](research/figure_catalog.json) · [76 条引用映射](research/citation_map.json) · [84 条来源](research/evidence.json) |
+| 如何核查离线文件？ | [校验程序](check_public.py) · [验证摘要](validation-summary.json) · [文件清单](file-manifest.sha256) |
 
 点击“保存HTML”可离线使用；“复制HTML代码”可在浏览器允许时复制完整源代码，受限时自动保存文件。正文和附录分别提供打印入口。网页与正式报告独立保存，不提供Word下载。
 
