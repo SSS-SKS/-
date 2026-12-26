@@ -1,0 +1,5 @@
+# Preserve archived bytes for the embedded offline downloads and checksum manifest.
+* -text
+tools/** text eol=lf
+.github/workflows/*.yml text eol=lf
+.gitattributes text eol=lf

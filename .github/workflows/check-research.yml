@@ -14,3 +14,4 @@ jobs:
           python-version: '3.12'
       - run: python check_core.py
       - run: python check_public.py
+      - run: python -m unittest discover -s tools -v
