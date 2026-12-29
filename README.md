@@ -1,6 +1,6 @@
 # 动力电池回收研究与情景复算
 
-[在线交互研究](https://sss-sks.github.io/-/) · [Python 开源工具](tools/) · [English guide](tools/README.md) · [离线网页](https://github.com/SSS-SKS/-/raw/refs/heads/main/index.html)
+[**回收率交互计算器**](https://sss-sks.github.io/-/explore.html) · [在线交互研究](https://sss-sks.github.io/-/) · [Python 开源工具](tools/) · [English guide](tools/README.md) · [离线网页](https://github.com/SSS-SKS/-/raw/refs/heads/main/index.html)
 
 **如果想回收 70% 的目标元素，前端至少要收集多少？** 假设收集后有 95% 进入有效工序，工序回收率为 85%，那么前端进入率至少要达到约 **86.69%**。即使全部收集，这两个环节也会把全链条回收率限制在 80.75%。网页可调整假设，Python 工具可批量比较方案。
 
